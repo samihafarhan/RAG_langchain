@@ -1,0 +1,1 @@
+Contextual Q&A System powered by Gemini 2.5 Pro (RAG Pipeline). Upload stories or documents and use the AI to ask questions and get precise answers based only on the provided text. Built with Python and LangChain. # RAG_langchain
